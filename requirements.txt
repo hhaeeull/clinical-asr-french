@@ -1,0 +1,11 @@
+torch>=2.4
+transformers>=5.0
+accelerate>=1.0
+peft>=0.18
+datasets>=4.0
+jiwer>=4.0
+soundfile>=0.12
+scipy>=1.11
+spacy>=3.7
+pyyaml>=6.0
+pytest>=8.0

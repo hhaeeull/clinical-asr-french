@@ -1,0 +1,9 @@
+# Values marked (paper) are reported in the ICNLSP 2026 paper. The rest are choices made here.
+model: openai/whisper-large-v3-turbo       # (paper)
+method: full
+output_dir: outputs/large-v3-turbo-full
+batch_size: 8                 # (paper)
+epochs: 3                     # (paper)
+learning_rate: 5.0e-6         # (paper)
+seed: 42                      # (paper)
+gradient_checkpointing: true  # lowers GPU memory

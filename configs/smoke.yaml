@@ -1,0 +1,14 @@
+# Checks the pipeline on a CPU or a free GPU. Not a meaningful experiment.
+model: openai/whisper-tiny
+method: lora
+output_dir: outputs/smoke
+batch_size: 8
+epochs: 1
+learning_rate: 1.0e-4
+seed: 42
+num_workers: 0
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.0
+  target_modules: [q_proj, v_proj]
