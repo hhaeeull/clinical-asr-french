@@ -3,7 +3,7 @@
 정신과 면담을 Whisper로 전사할 때 무엇을 놓치는지 평가하고, 파인튜닝으로 개선한 연구입니다.
 **정규화 WER을 26.9%에서 13.7%로** 낮췄습니다.
 
-- **논문:** [What Whisper Misses](https://aclanthology.org/2025.icnlsp-1.36) (ICNLSP 2025) · [Towards a clinical adaptation of the Whisper model for French](https://aclanthology.org/2026.icnlsp-1.32/) (ICNLSP 2026)
+- **논문:** [Evaluating ASR in a Clinical Context : What Whisper Misses](https://aclanthology.org/2025.icnlsp-1.36) (ICNLSP 2025) · [Towards a clinical adaptation of the Whisper model for French](https://aclanthology.org/2026.icnlsp-1.32/) (ICNLSP 2026)
 - **역할:** 두 논문의 제1저자. Whisper 평가와 파인튜닝 실험을 전담했습니다.
 
 > **이 레포의 코드는 논문에 적힌 방법을 바탕으로 2026년 12월에 다시 구현한 것입니다.** 논문 실험에 쓴 원본 코드가 아닙니다. 아래 결과는 논문의 수치이며, 이 코드로 다시 측정한 값이 아닙니다. 면담 녹음과 전사문은 연구 규정상 공개할 수 없습니다.
